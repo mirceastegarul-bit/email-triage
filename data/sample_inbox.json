@@ -1,0 +1,86 @@
+[
+  {
+    "id": "email-001",
+    "sender": "priya.narayan@nexoworks.io",
+    "subject": "Pricing enquiry — enterprise plan",
+    "body": "Hi there,\n\nI'm evaluating tools for our team of about 120 people. Could you send over pricing for the enterprise plan? We'd also love a demo before we commit to anything. Looking to buy before end of quarter.\n\nThanks,\nPriya",
+    "true_label": "Sales"
+  },
+  {
+    "id": "email-002",
+    "sender": "tobias.krell@fastmail.com",
+    "subject": "Dashboard keeps crashing on load",
+    "body": "Hello support team,\n\nSince your last update, the main dashboard crashes every time I open it in Firefox. I've tried clearing cache with no luck. Getting a JS error in the console: 'Cannot read properties of undefined'. Please help — I can't do my work.\n\nRegards,\nTobias",
+    "true_label": "Support"
+  },
+  {
+    "id": "email-003",
+    "sender": "finance@cloudventures.co",
+    "subject": "Outstanding invoice #INV-2024-889",
+    "body": "Dear Accounts Team,\n\nWe're following up on invoice #INV-2024-889 issued on the 1st of last month. The payment is now overdue by 15 days. Please confirm receipt and provide an updated billing contact so we can ensure prompt payment.\n\nBest,\nCloud Ventures Finance",
+    "true_label": "Billing"
+  },
+  {
+    "id": "email-004",
+    "sender": "amara.osei@example.com",
+    "subject": "Job application — Senior Backend Engineer",
+    "body": "Hi,\n\nI'm writing to apply for the Senior Backend Engineer position listed on your website. I've attached my resume and cover letter. I have 7 years of experience building distributed systems and would love the opportunity to contribute to your team.\n\nWarm regards,\nAmara Osei",
+    "true_label": "Careers"
+  },
+  {
+    "id": "email-005",
+    "sender": "partnerships@luminaratech.com",
+    "subject": "Explore a strategic partnership between our platforms",
+    "body": "Hello,\n\nI'm reaching out from Luminara Tech. We believe there's a strong case for a strategic alliance between our products — specifically around a white label integration and co-marketing arrangement. Would your team be open to an initial call to explore this opportunity?\n\nBest,\nDaria Volkov, Head of Partnerships",
+    "true_label": "Partnership"
+  },
+  {
+    "id": "email-006",
+    "sender": "noreply@prizecentral.biz",
+    "subject": "Congratulations — you have been selected as a winner!",
+    "body": "You have been selected as the lucky winner of a $5,000 prize! Click here to claim your free gift. This is a limited time offer — act now before it expires. No risk, 100% free. Simply fill in your details to receive your reward.",
+    "true_label": "Spam"
+  },
+  {
+    "id": "email-007",
+    "sender": "legal@brightfieldpartners.com",
+    "subject": "Legal notice — potential breach of contract",
+    "body": "Dear Sir/Madam,\n\nWe act as legal counsel to Brightfield Partners Ltd. It has come to our attention that your organisation may be in breach of contract under clause 7.2 of the agreement dated March 2023. We hereby issue formal notice and request your written response within 14 days. Failure to respond may result in litigation.\n\nYours faithfully,\nR. Marchetti, Attorney",
+    "true_label": "Legal"
+  },
+  {
+    "id": "email-008",
+    "sender": "hector.ruiz@zenithops.com",
+    "subject": "Can't log in after password reset",
+    "body": "Hi,\n\nI tried to reset password using the link in the email but after submitting the new password I'm taken to an error page and still can't log in. I've tried three times with no luck. My account is hector.ruiz@zenithops.com. This is blocking our whole team. Please help urgently.\n\nHector",
+    "true_label": "Support"
+  },
+  {
+    "id": "email-009",
+    "sender": "billing@orbitalsoftware.net",
+    "subject": "Refund request for duplicate charge",
+    "body": "Hello,\n\nI noticed our credit card was charged twice on the 14th for the same subscription fee. The transaction IDs are TXN-99201 and TXN-99202. Please issue a refund for the duplicate charge at your earliest convenience.\n\nThank you,\nOrbital Software Finance Team",
+    "true_label": "Billing"
+  },
+  {
+    "id": "email-010",
+    "sender": "nina.hoffmann@stellaracademy.org",
+    "subject": "Collaboration idea — joint online course",
+    "body": "Dear team,\n\nI'm Nina from Stellar Academy. We've been following your work and think there's a great opportunity to collaborate on a joint online course for our shared audience. This would be a co-marketing effort with no upfront cost. Would love to connect and explore this further.\n\nBest,\nNina",
+    "true_label": "Partnership"
+  },
+  {
+    "id": "email-011",
+    "sender": "no-reply@quickcash-earn.net",
+    "subject": "Earn money fast — guaranteed results!",
+    "body": "Hi there! Want to earn money fast from home? Our proven system delivers results in 48 hours. Thousands of winners are already earning. Unsubscribe anytime. Limited spots left — act now and receive a free gift package worth $200!",
+    "true_label": "Spam"
+  },
+  {
+    "id": "email-012",
+    "sender": "wei.chen@particleworks.io",
+    "subject": "Quick question about your upcoming webinar",
+    "body": "Hi,\n\nI saw you're hosting a webinar next week on workflow automation. I had a quick question: will the session be recorded and made available afterwards? I have a scheduling conflict but I'm very interested in the content.\n\nThanks,\nWei",
+    "true_label": "Other"
+  }
+]
